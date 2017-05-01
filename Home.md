@@ -1,4 +1,4 @@
-Huge thanks to @thejmazz for taking the time to write these notes about how the codebase works! 🍻
+Huge thanks to [**@thejmazz**](https://github.com/thejmazz) for taking the time to write these notes about how the codebase works! 🍻
 
 
 # React-Redux App Architecture
